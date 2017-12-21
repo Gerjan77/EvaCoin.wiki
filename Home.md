@@ -10,32 +10,31 @@ for our new sha-256d cryptocurrency: Available for MacOS and Windows.
 
 ![Client](https://i.imgur.com/0OcwG4P.jpg)
 
-Download and connect to the network
+[Download](https://github.com/Gerjan77/EvaCoin/releases), install and connect to the network
 
 ![connect](https://i.imgur.com/Mv2efwG.jpg)
 
 You can start mining directly into your wallet! Here's an example setup:
 EvaCoin.conf
+
 `server=1
+
 listen=1
+
 daemon=1
+
 rpcuser=Eva.W1
+
 rpcpassword=OpenSesame
+
 rpcallowip=localhost
+
 rpcport=6820
+
 addnode=87.209.44.238`
 
 `bfgminer.exe -o http://127.0.0.1:6820 -u Eva.W1 -p OpenSesame`
 
 ![Mining](https://i.imgur.com/JCsu2vu.jpg)
 
-
-
-
-
-
-
-
-
-
-Our currency comes with a wallet that supports mining directly into your wallet
+A special feature of EvaCoin is the flexibility of the network. The proof of work algorithm even allows for a DECREASE in the network hashrate.
