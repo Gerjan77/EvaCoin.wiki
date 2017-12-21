@@ -18,19 +18,12 @@ You can start mining directly into your wallet! Here's an example setup:
 EvaCoin.conf
 
 `server=1
-
 listen=1
-
 daemon=1
-
 rpcuser=Eva.W1
-
 rpcpassword=OpenSesame
-
 rpcallowip=localhost
-
 rpcport=6820
-
 addnode=87.209.44.238`
 
 `bfgminer.exe -o http://127.0.0.1:6820 -u Eva.W1 -p OpenSesame`
