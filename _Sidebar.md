@@ -1,0 +1,1 @@
+[Download](https://github.com/Gerjan77/EvaCoin/releases)
