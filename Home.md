@@ -1,6 +1,7 @@
 Welcome to the EvaCoin wiki!
 
 The EvaCoin Developers present a new cryptocurrency: The EvaCoin (Eva)
+
 Remember the days when Bitcoin just started? Back in 2012 it all was just small:
 The network hashrate, the blockchain size and the Proof of Work difficulty.  
 You could get rich by mining Bitcoin directly into your wallet.
