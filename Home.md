@@ -7,6 +7,7 @@ You could get rich by mining Bitcoin directly into your wallet.
 
 EvaCoin brings back those days with a client based on BitCoin 0.8.2
 for our new sha-256d cryptocurrency: Available for MacOS and Windows.
+![Mac Client](https://i.imgur.com/74W1wDn.jpg)
 
 ![Client](https://i.imgur.com/0OcwG4P.jpg)
 
